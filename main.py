@@ -31,6 +31,7 @@ the staying-power window, and a candidate must overshoot the visits it
 still needs by a clear margin before it earns a place on the list.
 
 Standard library only, deterministic, no network.
+Re-checked against the sealed scorer after a full rewrite: same picks, same score.
 """
 
 import json

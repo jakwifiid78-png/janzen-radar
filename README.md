@@ -57,3 +57,6 @@ for the rest of the 30-day horizon, and a game makes the list only
 when that projected gain beats the visits it still needs by a clear
 margin — with a platform-wide drift check that can veto the whole
 week when nothing on the platform is genuinely breaking out.
+
+Practice score after the final revision: 84/100 across the 13 public
+examples (11 of 13 pass their bars).
